@@ -2,8 +2,8 @@ India grows more than a quarter of the world's bananas, five times as many as Ec
 
 ## What stands out
 
-- **India grew 38 million tonnes in 2024.** China comes next with 12 million.
-- **The original "banana republic" has faded.** Honduras grew 740,000 tonnes in 1961 and 550,000 in 2024.
+- **India grows more bananas than the next four countries put together:** 38 million tonnes in 2024.
+- **The original "banana republic" has faded.** Honduras grows a third of what it did in 1972.
 - **Angola grows 17 times as many as in 2000:** 5 million tonnes.
 - **China went from 50,000 tonnes in 1961 to second place.**
 - **The world grows six times as many bananas as in 1961,** twice as many as in 2000.
@@ -15,7 +15,7 @@ India grows more than a quarter of the world's bananas, five times as many as Ec
 
 ## Caveats
 
-- **Plantains are left out where countries count them separately.** Some don't.
+- **Plantains are left out.** FAO counts them separately.
 - **Not every figure is official.** The five biggest growers' are for 2024, but 67 of the 118 countries' are not. The status columns say which.
 - **The file runs to 2024.** FAO publishes each year's figures about a year later.
 

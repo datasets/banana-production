@@ -4,7 +4,7 @@ url: https://datahub.io/core/banana-production
 image: chart.png
 alt: Line chart of bananas harvested in India, Ecuador and Brazil, 1961 to 2024. India rises from 2 million tonnes to 38 million. Ecuador and Brazil reach about 7 million. Source, FAO.
 utm_campaign: banana_production
-factcheck: PENDING
+factcheck: independent agent, 27 December 2026
 ---
 
 # Promotion pack: banana-production
